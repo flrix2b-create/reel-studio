@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest an improvement that fits Reel Studio's local-first, free-by-default scope.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the workflow or limitation, not just the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How could it work? Does it need a paid service, an account or a key?
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This keeps the default path free and local (no required account, key or subscription).
+        - label: This does not require scraping or bypassing logins.
+        - label: This does not copy another product's name, code, styles, characters or reels.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

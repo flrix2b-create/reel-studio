@@ -1,0 +1,19 @@
+{
+  "title": "Three rules for a reel people watch",
+  "theme": "../../brand/looks/midnight-pop.json",
+  "size": "reels",
+  "voice": "af_heart",
+  "pace": 1.15,
+  "music": true,
+  "captions": "bold",
+  "transition": "push",
+  "cover": "auto",
+  "defaults": "0.6",
+  "watermark": false,
+  "brand": {
+    "accent": "#EA580C",
+    "background": "#0B1220",
+    "ink": "#F8FAFC"
+  },
+  "targetSeconds": 32
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+coverage/
+
+# Reel build artifacts (sources and reels/<slug>/ are committed)
+reels/*/build/
+reels/*/out/
+reels/*/history/
+
+# Local and private data
+data/insights.json
+content-plan.json
+reports/
+.env
+.env.*
+!.env.example
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp

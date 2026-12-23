@@ -1,0 +1,45 @@
+{
+  "name": "reel-studio",
+  "version": "0.1.0",
+  "description": "Free, local-first short-video studio for Instagram Reels, built on explainroo (MIT): brand looks, an agent skill, a content calendar and weekly insights.",
+  "license": "MIT",
+  "homepage": "https://github.com/flrix2b-create/reel-studio#readme",
+  "bugs": {
+    "url": "https://github.com/flrix2b-create/reel-studio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flrix2b-create/reel-studio.git"
+  },
+  "type": "module",
+  "keywords": [
+    "reels",
+    "instagram-reels",
+    "short-video",
+    "video",
+    "explainroo",
+    "agent-skill",
+    "opencode",
+    "content-creation",
+    "local-first",
+    "text-to-speech",
+    "ffmpeg"
+  ],
+  "scripts": {
+    "doctor": "node scripts/reel.mjs doctor",
+    "doctor:fetch": "node scripts/reel.mjs doctor --fetch",
+    "new": "node scripts/reel.mjs new",
+    "list": "node scripts/reel.mjs list",
+    "brand": "node scripts/reel.mjs brand",
+    "reel": "node scripts/reel.mjs",
+    "schedule": "node scripts/schedule.mjs",
+    "insights": "node scripts/insights.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "explainroo": "0.6.2"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}

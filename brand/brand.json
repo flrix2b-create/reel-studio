@@ -1,0 +1,36 @@
+{
+  "name": "Your Brand",
+  "handle": "@yourhandle",
+  "defaultStyle": "midnight-pop",
+  "voice": "af_heart",
+  "targetSeconds": 32,
+  "watermark": false,
+  "tone": "Plain-spoken and concrete. One idea per sentence. Short sentences. No hype, no filler, no em dashes.",
+  "audience": "People who want a practical idea explained in under a minute.",
+  "cta": "",
+  "defaultHashtags": ["#reels", "#shortvideo"],
+  "styles": {
+    "midnight-pop": {
+      "label": "Midnight Pop",
+      "description": "Dark navy, warm orange accent, punchy push transitions and tech music.",
+      "theme": "brand/looks/midnight-pop.json",
+      "brand": {
+        "accent": "#EA580C",
+        "background": "#0B1220",
+        "ink": "#F8FAFC"
+      },
+      "voice": "af_heart"
+    },
+    "forest-glow": {
+      "label": "Forest Glow",
+      "description": "Deep forest green, teal accent, calmer music.",
+      "theme": "brand/looks/forest-glow.json",
+      "brand": {
+        "accent": "#0F9D8F",
+        "background": "#061A16",
+        "ink": "#ECFDF5"
+      },
+      "voice": "af_heart"
+    }
+  }
+}

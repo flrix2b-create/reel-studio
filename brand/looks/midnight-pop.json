@@ -1,0 +1,25 @@
+{
+  "extends": "midnight",
+  "name": "midnight-pop",
+  "dark": true,
+  "bg": "#0B1220",
+  "ink": "#F8FAFC",
+  "muted": "#94A3B8",
+  "surface": "#141D33",
+  "accent": "orange",
+  "colors": {
+    "red": "#FB7185",
+    "orange": "#EA580C",
+    "yellow": "#FACC15",
+    "green": "#34D399",
+    "teal": "#2DD4BF",
+    "blue": "#60A5FA",
+    "purple": "#A78BFA",
+    "pink": "#F472B6",
+    "gray": "#94A3B8",
+    "ink": "#F8FAFC"
+  },
+  "background": "glow",
+  "transition": "push",
+  "music": "tech"
+}

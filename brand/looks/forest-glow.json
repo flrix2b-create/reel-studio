@@ -1,0 +1,25 @@
+{
+  "extends": "midnight",
+  "name": "forest-glow",
+  "dark": true,
+  "bg": "#061A16",
+  "ink": "#ECFDF5",
+  "muted": "#86A89E",
+  "surface": "#0B2A23",
+  "accent": "teal",
+  "colors": {
+    "red": "#F87171",
+    "orange": "#FB923C",
+    "yellow": "#FDE047",
+    "green": "#4ADE80",
+    "teal": "#0F9D8F",
+    "blue": "#60A5FA",
+    "purple": "#C4B5FD",
+    "pink": "#F9A8D4",
+    "gray": "#94A3B8",
+    "ink": "#ECFDF5"
+  },
+  "background": "glow",
+  "transition": "push",
+  "music": "calm"
+}
